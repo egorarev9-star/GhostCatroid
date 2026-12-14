@@ -1,4 +1,5 @@
 /*
+import org.catrobat.catroid.formulaeditor.FormulaElement
  * Catroid: An on-device visual programming system for Android devices
  * Copyright (C) 2010-2026 The Catrobat Team
  * (<http://developer.catrobat.org/credits>)
