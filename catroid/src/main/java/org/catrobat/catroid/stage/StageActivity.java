@@ -106,6 +106,8 @@ import static org.catrobat.catroid.ui.MainMenuActivity.surveyCampaign;
 import static org.koin.java.KoinJavaComponent.get;
 
 public class StageActivity extends AndroidApplication implements PermissionHandlingActivity, PermissionAdaptingActivity {
+    private static StageActivity stageActivity;
+
 
 	public static final String TAG = StageActivity.class.getSimpleName();
 	public static StageListener stageListener;
