@@ -6,6 +6,7 @@ import android.widget.BaseAdapter;
 import android.widget.TextView;
 
 import org.catrobat.catroid.R;
+import org.catrobat.catroid.content.bricks.BrickViewProvider;
 import org.catrobat.catroid.content.Sprite;
 import org.catrobat.catroid.content.actions.ScriptSequenceAction;
 import org.catrobat.catroid.formulaeditor.Formula;
@@ -31,8 +32,7 @@ public class WebViewBrick extends FormulaBrick {
     @Override
     public View getView(Context context, int brickId, BaseAdapter baseAdapter) {
         view = View.inflate(context, R.layout.brick_webview, null);
-        view = BrickViewProvider.setAlphaOnView(view, alphaValue);
-        TextView edit = view.findViewById(R.id.brick_webview_edit_text);
+                TextView edit = view.findViewById(R.id.brick_webview_edit_text);
         getFormulaWithBrickField(BrickField.URL).setTextFieldId(R.id.brick_webview_edit_text);
         getFormulaWithBrickField(BrickField.URL).refreshTextField(view);
         edit.setOnClickListener(this);
