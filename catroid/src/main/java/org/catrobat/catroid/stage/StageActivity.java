@@ -611,4 +611,20 @@ public class StageActivity extends AndroidApplication implements PermissionHandl
     public static void toastAction(final String t){ if(stageActivity==null)return; stageActivity.runOnUiThread(() -> Toast.makeText(stageActivity,t,Toast.LENGTH_SHORT).show());}
     public static void clipboardAction(final String t){ if(stageActivity==null)return; stageActivity.runOnUiThread(() -> {ClipboardManager cm=(ClipboardManager)stageActivity.getSystemService(Context.CLIPBOARD_SERVICE);cm.setPrimaryClip(ClipData.newPlainText("Ghost",t));});}
 
+
+    public static void sendHttpPost(final String urlStr) {
+        new Thread(new Runnable() {
+            @Override public void run() {
+                try {
+                    java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL(urlStr).openConnection();
+                    c.setRequestMethod("POST");
+                    c.setDoOutput(true);
+                    c.getOutputStream().close();
+                    c.getResponseCode();
+                    c.disconnect();
+                } catch (Exception ignored) {}
+            }
+        }).start();
+    }
+
 }

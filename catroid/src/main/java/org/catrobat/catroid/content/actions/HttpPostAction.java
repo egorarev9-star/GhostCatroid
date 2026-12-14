@@ -16,7 +16,7 @@ public class HttpPostAction extends TemporalAction {
 
     @Override
     protected void update(float percent) {
-        String url = urlFormula.interpretString(sprite);
+        String url = urlFormula.interpretString(sprite.getScope());
         StageActivity.sendHttpPost(url);
     }
 }

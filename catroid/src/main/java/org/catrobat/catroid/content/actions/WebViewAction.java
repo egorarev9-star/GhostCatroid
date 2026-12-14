@@ -16,7 +16,7 @@ public class WebViewAction extends TemporalAction {
 
     @Override
     protected void update(float percent) {
-        String url = urlFormula.interpretString(sprite);
+        String url = urlFormula.interpretString(sprite.getScope());
         StageActivity.showWebView(url);
     }
 }
