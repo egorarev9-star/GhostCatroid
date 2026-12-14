@@ -9,4 +9,10 @@ public class ToastBrick extends FormulaBrick {
     @Override public void addActionToSequence(Sprite s, ScriptSequenceAction q) {
         q.addAction(s.getActionFactory().createToastAction(s, q, getFormulaWithBrickField(BrickField.TOAST)));
     }
+    
+    @Override
+    public int getViewResource() {
+        return R.layout.brick_toast;
     }
+
+}

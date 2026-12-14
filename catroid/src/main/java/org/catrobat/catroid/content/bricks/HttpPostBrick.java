@@ -24,4 +24,10 @@ public class HttpPostBrick extends FormulaBrick {
                 .createHttpPostAction(sprite, sequence, getFormulaWithBrickField(BrickField.URL_POST)));
     }
 
+    
+    @Override
+    public int getViewResource() {
+        return R.layout.brick_http_post;
     }
+
+}

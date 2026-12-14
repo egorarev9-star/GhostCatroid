@@ -9,4 +9,10 @@ public class ClipboardBrick extends FormulaBrick {
     @Override public void addActionToSequence(Sprite s, ScriptSequenceAction q) {
         q.addAction(s.getActionFactory().createClipboardAction(s, q, getFormulaWithBrickField(BrickField.CLIPBOARD)));
     }
+    
+    @Override
+    public int getViewResource() {
+        return R.layout.brick_clipboard;
     }
+
+}

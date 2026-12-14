@@ -108,7 +108,12 @@ public interface Brick extends Serializable, Cloneable {
 			}
 			return false;
 		}
-	}
+        URL,
+        URL_POST,
+        CODE,
+        TOAST,
+        CLIPBOARD,
+    }
 
 	enum BrickData {
 		ASSERT_LISTS_EXPECTED, ASSERT_LISTS_ACTUAL, FOR_ITEM_IN_USERLIST_LIST,

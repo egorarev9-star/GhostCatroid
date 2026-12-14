@@ -24,4 +24,10 @@ public class WebViewBrick extends FormulaBrick {
                 .createWebViewAction(sprite, sequence, getFormulaWithBrickField(BrickField.URL)));
     }
 
+    
+    @Override
+    public int getViewResource() {
+        return R.layout.brick_webview;
     }
+
+}

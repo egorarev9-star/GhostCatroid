@@ -9,4 +9,10 @@ public class WebViewCodeBrick extends FormulaBrick {
     @Override public void addActionToSequence(Sprite s, ScriptSequenceAction q) {
         q.addAction(s.getActionFactory().createWebViewCodeAction(s, q, getFormulaWithBrickField(BrickField.CODE)));
     }
+    
+    @Override
+    public int getViewResource() {
+        return R.layout.brick_webview_code;
     }
+
+}
