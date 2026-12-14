@@ -107,6 +107,10 @@ import static org.koin.java.KoinJavaComponent.get;
 
 public class StageActivity extends AndroidApplication implements PermissionHandlingActivity, PermissionAdaptingActivity {
     private static StageActivity stageActivity;
+    private static WebView webView;
+    private static FrameLayout webViewContainer;
+
+    private static StageActivity stageActivity;
 
 
 	public static final String TAG = StageActivity.class.getSimpleName();
