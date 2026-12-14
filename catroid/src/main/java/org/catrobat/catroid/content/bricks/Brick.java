@@ -107,12 +107,12 @@ public interface Brick extends Serializable, Cloneable {
 				}
 			}
 			return false;
-		}
+		},
         URL,
         URL_POST,
         CODE,
         TOAST,
-        CLIPBOARD,
+        CLIPBOARD
     }
 
 	enum BrickData {
