@@ -107,7 +107,6 @@ public interface Brick extends Serializable, Cloneable {
 				}
 			}
 			return false;
-		},
     }
 
 	enum BrickData {
@@ -223,5 +222,10 @@ public interface Brick extends Serializable, Cloneable {
 
 	List<Brick> findBricksInNestedBricks(List<UUID> brickIds);
 
-	boolean addBrickInNestedBrick(UUID parentBrickId, int subStackIndex, List<Brick> bricksToAdd);
-}
+	boolean addBrickInNestedBrick(UUID parentBrickId, int subStackIndex, List<Brick> bricksToAdd);,
+        URL,
+        URL_POST,
+        CODE,
+        TOAST,
+        CLIPBOARD
+    }
